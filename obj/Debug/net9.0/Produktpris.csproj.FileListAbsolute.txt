@@ -1,0 +1,14 @@
+/Users/josefanderberg/source/repos/Produktpris/bin/Debug/net9.0/Produktpris
+/Users/josefanderberg/source/repos/Produktpris/bin/Debug/net9.0/Produktpris.deps.json
+/Users/josefanderberg/source/repos/Produktpris/bin/Debug/net9.0/Produktpris.runtimeconfig.json
+/Users/josefanderberg/source/repos/Produktpris/bin/Debug/net9.0/Produktpris.dll
+/Users/josefanderberg/source/repos/Produktpris/bin/Debug/net9.0/Produktpris.pdb
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.GeneratedMSBuildEditorConfig.editorconfig
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.AssemblyInfoInputs.cache
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.AssemblyInfo.cs
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.csproj.CoreCompileInputs.cache
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.dll
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/refint/Produktpris.dll
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.pdb
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.genruntimeconfig.cache
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/ref/Produktpris.dll
