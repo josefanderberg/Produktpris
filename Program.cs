@@ -4,27 +4,33 @@ class Program
 {
     static void Main(string[] args)
     {
-
         Console.WriteLine("What did you buy?");
-
         string product = Console.ReadLine()!;
 
+        double price;
         Console.WriteLine("How much did it cost per piece?");
-        double price = double.Parse(Console.ReadLine()!);
+        while (!double.TryParse(Console.ReadLine(), out price) || price <= 0)
+        {
+            Console.WriteLine("Please enter a valid positive number for the price.");
+        }
 
+        int quantity;
         Console.WriteLine("How many pieces did you buy?");
-        int quantity = int.Parse(Console.ReadLine()!);
+        while (!int.TryParse(Console.ReadLine(), out quantity) || quantity <= 0)
+        {
+            Console.WriteLine("Please enter a valid positive integer for the quantity.");
+        }
 
-        double total = calculateTotal(product, price, quantity);
-        Console.WriteLine($"The total cost for {quantity} {product}(s) is {total} including tax. ");
+        double tax;
+        Console.WriteLine("How much is the tax rate? (default is 25%)");
+        while(!double.TryParse(Console.ReadLine(), out tax));
 
-
+        double total = calculateTotal(product, price, quantity, tax);
+        Console.WriteLine($"The total cost for {quantity} {product}(s) is {total:F2} including tax. ");
     }
-    static double calculateTotal(string product, double price, int quantity, double tax = 0.25)
+    static double calculateTotal(string product, double price, int quantity, double tax = 25)
     {
-        double total = (price * quantity) * (1 + tax);
+        double total = (price * quantity) * ((100 + tax) /100);
         return total;
     }
 }
-
-// 1+ VAT

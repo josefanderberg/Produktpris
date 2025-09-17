@@ -12,3 +12,4 @@
 /Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.pdb
 /Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.genruntimeconfig.cache
 /Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/ref/Produktpris.dll
+/Users/josefanderberg/source/repos/Produktpris/obj/Debug/net9.0/Produktpris.sourcelink.json

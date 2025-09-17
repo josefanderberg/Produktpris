@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Produktpris")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b6daeb138f980d5dd61a0c9ef9eacdc4bfe23402")]
 [assembly: System.Reflection.AssemblyProductAttribute("Produktpris")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Produktpris")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
