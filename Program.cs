@@ -23,7 +23,10 @@ class Program
 
         double tax;
         Console.WriteLine("How much is the tax rate? (default is 25%)");
-        while(!double.TryParse(Console.ReadLine(), out tax));
+        while(!double.TryParse(Console.ReadLine(), out tax))
+        {
+            Console.WriteLine("Please enter a valid number for the tax rate. eg. 25 for 25%");
+        }
 
         double total = calculateTotal(product, price, quantity, tax);
         Console.WriteLine($"The total cost for {quantity} {product}(s) is {total:F2} including tax. ");
